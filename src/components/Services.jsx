@@ -15,7 +15,7 @@ const Services = () => {
           <img
             src="/images/fork1.webp"
             alt="Heavy Material Lifting"
-            className="h-44 w-full object-cover"
+            className="h-40 sm:h-44 w-full object-contain sm:object-cover bg-gray-200"
           />
           <div className="p-5">
             <h3 className="font-bold mb-2">(a) Heavy Lifting</h3>
@@ -30,7 +30,7 @@ const Services = () => {
           <img
             src="/images/fork1.webp"
             alt="Warehouse Handling"
-            className="h-44 w-full object-cover"
+            className="h-40 sm:h-44 w-full object-contain sm:object-cover bg-gray-200"
           />
           <div className="p-5">
             <h3 className="font-bold mb-2">(b) Warehouse Handling</h3>
@@ -45,7 +45,7 @@ const Services = () => {
           <img
             src="/images/fork1.webp"
             alt="Packaging and Stacking"
-            className="h-44 w-full object-cover"
+            className="h-40 sm:h-44 w-full object-contain sm:object-cover bg-gray-200"
           />
           <div className="p-5">
             <h3 className="font-bold mb-2">(c) Packaging & Stacking</h3>
@@ -60,7 +60,7 @@ const Services = () => {
           <img
             src="/images/fork1.webp"
             alt="Industrial Shifting"
-            className="h-44 w-full object-cover"
+            className="h-40 sm:h-44 w-full object-contain sm:object-cover bg-gray-200"
           />
           <div className="p-5">
             <h3 className="font-bold mb-2">(d) Industrial Shifting</h3>
