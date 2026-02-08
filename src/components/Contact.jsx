@@ -1,12 +1,12 @@
 const Contact = () => {
   return (
-    <section
+    <section  
       id="contact"
       className="py-20 bg-white px-6"
     >
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
 
-        {/* Left Content */}
+       
         <div>
           <h2 className="text-3xl font-bold mb-4">
             Contact Us
@@ -23,7 +23,7 @@ const Contact = () => {
           </div>
         </div>
 
-        {/* Right Form */}
+       
         <form className="bg-gray-100 p-8 rounded shadow space-y-4">
           <div>
             <label className="block text-sm font-medium mb-1">
