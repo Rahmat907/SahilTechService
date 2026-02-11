@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <div>
       <footer className="bg-slate-900 text-white text-center py-4">
-      © 2026 MaterialPro. All rights reserved.
+      © 2026 Sahil Tech. All rights reserved.
     </footer>
     </div>
   )

@@ -17,9 +17,11 @@ const Contact = () => {
           </p>
 
           <div className="space-y-2 text-gray-700">
-            <p><strong>📍 Location:</strong> Indore, India</p>
-            <p><strong>📞 Phone:</strong> +91 98765 43210</p>
-            <p><strong>📧 Email:</strong> info@materialpro.com</p>
+            <p><strong>   GSTIN:</strong> 06JYYPS7120E1ZS</p>
+            <p><strong>   TRADE NAME:</strong> M/S SAHIL TECH.</p>
+            <p><strong>📍 Location:</strong> KILLA NO. 62/10,DHARAM COLONY,PALAM VIHAR EXTN. GURUGRAM,PALAM VIHAR,GURGAON,HARYANA,122001</p>
+            <p><strong>📞 Phone:</strong> +91 90156 26577</p>
+            <p><strong>📧 Email:</strong> Sahiltech.02@gmail.com</p>
           </div>
         </div>
 

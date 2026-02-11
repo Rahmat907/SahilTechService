@@ -5,7 +5,7 @@ const Hero = () => {
     <div>
       <section className="min-h-[85vh] bg-slate-800 text-white flex items-center justify-center text-center px-6">
       <div>
-        <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+        {/* <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
           Professional <br />
           Material Handling Services
         </h1>
@@ -17,7 +17,8 @@ const Hero = () => {
 
         <button className="mt-10 bg-green-500 text-black px-8 py-4 text-lg font-semibold rounded hover:bg-green-400 transition">
           Get Quote
-        </button>
+        </button> */}
+        <img src="/images/info.jpeg" alt="The Info table" />
       </div>
     </section>
 
